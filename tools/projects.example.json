@@ -1,0 +1,61 @@
+{
+  "_說明": "keywords 不分大小寫；英數關鍵字會自動加邊界（PRJA 不會誤中 PRJAX）。比對範圍：主旨、討論串、附件名稱、正文最新一段（引用的舊信不算）。projects 可同時命中多個；都沒命中才套用 groups。",
+  "projects": [
+    {
+      "name": "Project A",
+      "keywords": [
+        "PRJA"
+      ]
+    },
+    {
+      "name": "Project B",
+      "keywords": [
+        "PRJB",
+        "Project B 別名1",
+        "Project B 別名2",
+        "B案"
+      ]
+    },
+    {
+      "name": "Project C",
+      "keywords": [
+        "PRJC"
+      ]
+    },
+    {
+      "name": "Project D",
+      "keywords": [
+        "PRJD"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "name": "_系統通知",
+      "senders": [
+        "postmaster",
+        "Teams 中",
+        "Autodesk Forma",
+        "Google Cloud",
+        "GRAITEC"
+      ],
+      "keywords": [
+        "Webinar",
+        "每小時摘要",
+        "Blocked / Passed Mail List"
+      ]
+    },
+    {
+      "name": "_行政人資",
+      "senders": [
+        "ORG-HR"
+      ],
+      "keywords": [
+        "面試",
+        "請假",
+        "企業大學",
+        "教戰守策"
+      ]
+    }
+  ]
+}

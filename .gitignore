@@ -1,0 +1,49 @@
+# ── 機敏資料：一律不進版控 ─────────────────────────────
+# 這個 repo 只放「方法與工具」。郵件、知識庫內容、報告都留在本機。
+
+# 匯出的郵件、附件、報告、閱讀狀態
+/mail/
+/reports/
+/status-export/
+mail-status_*.json
+
+# 知識庫內容（只保留結構說明）
+/knowledge/*
+!/knowledge/README.md
+
+# 個人化設定（含專案名稱、信箱網域、負責人）
+/tools/projects.json
+/CLAUDE.local.md
+*.local.json
+*.local.md
+*.local.txt
+
+# 參考資料、子專案、其他工作成果
+/reference/
+/subprojects/
+/bim_f10/
+/recruit/
+
+# 常見的郵件與辦公文件格式（避免誤加）
+*.msg
+*.eml
+*.pst
+*.ost
+*.docx
+*.doc
+*.xlsx
+*.xls
+*.pptx
+*.pdf
+*.csv
+*.zip
+*.7z
+
+# 工具產生物與本機狀態
+__pycache__/
+*.pyc
+.claude/
+.vscode/
+*.log
+~$*
+Thumbs.db
