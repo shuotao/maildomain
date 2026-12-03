@@ -13,4 +13,4 @@
 
 編碼：`*.json` 為 UTF-8 with BOM，Python 讀寫用 `encoding="utf-8-sig"`。
 
-初始化：建立空的 `threads.json`、`status.json`、`orgs.json`（內容 `{}`）、`todo-next.md`、`status-log.md` 與 `daily\` 資料夾即可開始。
+初始化：執行 `tools\Init-Knowledge.ps1`，會建立空骨架（`threads.json` 含 `asof`／`topics`／`glossary`，`status.json` 含 `items`，`orgs.json` 含 `units`／`domains`）；已存在的檔案不會覆寫。

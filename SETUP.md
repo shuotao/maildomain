@@ -11,7 +11,7 @@
 1. 取得本 repo，放到任意資料夾。
 2. 複製 `tools\projects.example.json` 為 `tools\projects.json`，改成你的專案名稱與關鍵字（這個檔不進版控）。
 3. 開啟 `tools\Export-OutlookMail.ps1` 與 `tools\Tag-Projects.ps1`，把 `$InternalDomainPattern` 改成你公司信箱網域的關鍵字（用來區分內部與外部寄件者）。
-4. 依 `knowledge\README.md` 建立空的知識庫檔案。
+4. 執行一次 `tools\Init-Knowledge.ps1` 建立空的知識庫骨架（結構說明見 `knowledge\README.md`）。
 5. 執行一次 `tools\Register-MailLink.ps1`，註冊報告頁「開原信」連結（寫入目前使用者的登錄檔）。
 6. 編輯 `CLAUDE.md`，填入你的身分、專案、語言。
 7. `docs\mail-check.md` 步驟 2 的 Edge 設定檔編號（Profile N）改成你電腦的編號（在 `edge://version` 查）。
